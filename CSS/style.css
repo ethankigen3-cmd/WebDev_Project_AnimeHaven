@@ -252,120 +252,30 @@ main img {
         max-width: 900px;
     }
 }
-
-/* General page styling */
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #121212;
-    color: white;
-}
-
-
-/* Website header */
-
-header {
-    background-color: orangered;
-    padding: 20px;
-    text-align: center;
-}
-
-header h1 {
-    margin-top: 0;
-}
-
-
-/* Navigation links */
-
-.heading {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-}
-
-.heading a {
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
-    font-weight: bold;
-    padding: 8px 12px;
-}
-
-.heading a:hover {
-    background-color: orangered;
-    color: #ffd700;
-    border-radius: 5px;
-}
-
-
-/* Contact form container */
-
-.contact-container {
-    max-width: 700px;
-    margin: 40px auto;
-    padding: 25px;
-    background-color: #1f1f1f;
-    border-radius: 10px;
-}
-
-.contact-container h2 {
+#contact {
+    background-color: black;
+    padding: 30px;
+    text-align:center;
+    font-size: 25px;
     color: orangered;
 }
 
-
-/* Form fields */
-
 .form-group {
-    margin-bottom: 20px;
+    background-color: black;
+    padding: 30px;
+    text-align:center;
+    font-size: 25px;
+    color: orangered;
 }
 
-.form-group label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
+.error {
+    color: red;
+    font-size: 18px;
+    margin-top: 5px;
 }
 
-.form-group input,
-.form-group select,
-.form-group textarea {
-    width: 100%;
-    padding: 12px;
-    border: 2px solid orangered;
-    border-radius: 5px;
-    box-sizing: border-box;
-    font-size: 16px;
-}
-
-.form-group textarea {
-    resize: vertical;
-}
-
-button {
-    background-color: orangered;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 5px;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: orangered;
-}
-
-
-#formResponse {
-    margin-top: 20px;
-    color: #ffd700;
-    font-weight: bold;
-}
-
-
-footer {
-    background-color: #1f1f1f;
-    text-align: center;
-    padding: 15px;
-    margin-top: 40px;
+#successMessage {
+    color: green;
+    font-size: 20px;
+    margin-top: 5px;
 }

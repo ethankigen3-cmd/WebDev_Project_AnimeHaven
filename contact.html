@@ -4,94 +4,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Anime Haven</title>
 
-    <link rel="stylesheet" href="style.css">
+    <title>Anime Haven - Contact Us</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 
-<body>
+<body class="homepage">
 
     <header>
-        <h1>Anime Haven</h1>
+        <h1 class="title">Contact Us</h1>
+    </header>
 
+    <nav>
         <div class="heading">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
         </div>
-    </header>
+    </nav>
 
-    <main class="contact-container">
-        <h2>Contact Us</h2>
-
-        <p>
-            Have a question or an anime recommendation?
-            Send Anime Haven a message using the form below.
+    <main class="content-box">
+        <p id="contact">
+            We would love to hear from you! Reach out to us with any questions:
         </p>
-
         <form id="contactForm">
 
-            <div class="form-group">
-                <label for="fullName">Full Name:</label>
+    <div class="form-group">
+        <label for="fullName">Full Name:</label>
 
-                <input
-                    type="text"
-                    id="fullName"
-                    name="fullName"
-                    placeholder="Enter your full name"
-                    required
-                >
-            </div>
+        <input
+            type="text"
+            id="fullName"
+            name="fullName"
+        >
 
-            <div class="form-group">
-                <label for="email">Email Address:</label>
+        <p class="error" id="nameError"></p>
+    </div>
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email address"
-                    required
-                >
-            </div>
+    <div class="form-group">
+        <label for="emailAddress">Email Address:</label>
 
-            <div class="form-group">
-                <label for="contactMethod">
-                    Preferred Contact Method:
-                </label>
+        <input
+            type="email"
+            id="emailAddress"
+            name="emailAddress"
 
-                <select
-                    id="contactMethod"
-                    name="contactMethod"
-                    required
-                >
-                    <option value="">Choose an option</option>
-                    <option value="email">Email</option>
-                    <option value="phone">Phone</option>
-                    <option value="none">None</option>
-                </select>
-            </div>
+        <p class="error" id="emailError"></p>
+    </div>
 
-            <div class="form-group">
-                <label for="message">Message:</label>
+    <div class="form-group">
+        <label for="contactMethod">
+            Preferred Contact Method:
+        </label>
 
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="6"
-                    placeholder="Enter your message"
-                    required
-                ></textarea>
-            </div>
+        <select id="contactMethod" name="contactMethod">
+            <option value="">Choose a contact method</option>
+            <option value="email">Email</option>
+            <option value="phone">Phone</option>
+            <option value="none">None</option>
+        </select>
 
-            <button type="submit">Send Message</button>
+        <p class="error" id="methodError"></p>
+    </div>
 
-        </form>
+    <div class="form-group">
+        <label for="message">Message:</label>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="6"
+        ></textarea>
+
+        <p class="error" id="messageError"></p>
+    </div>
+
+    <button type="submit">Send Message</button>
+
+    <p id="successMessage"></p>
+
+</form>
+
+
     </main>
-
-    <footer>
-        <p>&copy; 2026 Anime Haven</p>
-    </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>

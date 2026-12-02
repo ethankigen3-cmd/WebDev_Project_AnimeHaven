@@ -266,7 +266,7 @@ body {
 /* Website header */
 
 header {
-    background-color: #6a0dad;
+    background-color: orangered;
     padding: 20px;
     text-align: center;
 }
@@ -293,7 +293,7 @@ header h1 {
 }
 
 .heading a:hover {
-    background-color: #8a2be2;
+    background-color: orangered;
     color: #ffd700;
     border-radius: 5px;
 }
@@ -310,7 +310,7 @@ header h1 {
 }
 
 .contact-container h2 {
-    color: #b76eff;
+    color: orangered;
 }
 
 
@@ -331,7 +331,7 @@ header h1 {
 .form-group textarea {
     width: 100%;
     padding: 12px;
-    border: 2px solid #6a0dad;
+    border: 2px solid orangered;
     border-radius: 5px;
     box-sizing: border-box;
     font-size: 16px;
@@ -341,11 +341,8 @@ header h1 {
     resize: vertical;
 }
 
-
-/* Submit button */
-
 button {
-    background-color: #6a0dad;
+    background-color: orangered;
     color: white;
     padding: 12px 25px;
     border: none;
@@ -355,11 +352,9 @@ button {
 }
 
 button:hover {
-    background-color: #8a2be2;
+    background-color: orangered;
 }
 
-
-/* Form response */
 
 #formResponse {
     margin-top: 20px;
@@ -367,8 +362,6 @@ button:hover {
     font-weight: bold;
 }
 
-
-/* Footer */
 
 footer {
     background-color: #1f1f1f;

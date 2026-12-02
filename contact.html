@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact Us | Anime Haven</title>
+    <title>Contact | Anime Haven</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,19 +15,20 @@
     <header>
         <h1>Anime Haven</h1>
 
-        <nav>
+        <div class="heading">
             <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="contact.html">Contact Us</a>
-        </nav>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
     </header>
 
-    <main>
-        <h2>Contact Anime Haven</h2>
+    <main class="contact-container">
+
+        <h2>Contact Us</h2>
 
         <p>
             Have a question or an anime recommendation?
-            Complete the form below to contact us.
+            Send Anime Haven a message using the form below.
         </p>
 
         <form id="contactForm">
@@ -66,7 +67,7 @@
                     name="contactMethod"
                     required
                 >
-                    <option value="">Select an option</option>
+                    <option value="">Choose an option</option>
                     <option value="email">Email</option>
                     <option value="phone">Phone</option>
                     <option value="none">None</option>
@@ -90,6 +91,7 @@
         </form>
 
         <p id="formResponse"></p>
+
     </main>
 
     <footer>

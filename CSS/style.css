@@ -28,7 +28,7 @@
     gap: 30px;
 }
 
-heading a {
+.heading a {
     color: white;
     background-color: transparent;
     text-decoration: none;
@@ -253,3 +253,126 @@ main img {
     }
 }
 
+/* General page styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+
+/* Website header */
+
+header {
+    background-color: #6a0dad;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-top: 0;
+}
+
+
+/* Navigation links */
+
+.heading {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.heading a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+.heading a:hover {
+    background-color: #8a2be2;
+    color: #ffd700;
+    border-radius: 5px;
+}
+
+
+/* Contact form container */
+
+.contact-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #1f1f1f;
+    border-radius: 10px;
+}
+
+.contact-container h2 {
+    color: #b76eff;
+}
+
+
+/* Form fields */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #6a0dad;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* Submit button */
+
+button {
+    background-color: #6a0dad;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8a2be2;
+}
+
+
+/* Form response */
+
+#formResponse {
+    margin-top: 20px;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #1f1f1f;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
